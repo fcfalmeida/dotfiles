@@ -68,7 +68,7 @@ return {
 			{ "<leader>sg", search_grep, desc = "[S]earch [G]rep" },
 			{ "<leader>sw", search_word, desc = "[S]earch Current [W]ord" },
 			{ "<leader>sdg", search_diagnostics_global, desc = "[S]earch [D]iagnostics [G]lobally" },
-			{ "<leader>sdc", search_diagnostics_current, desc = "[S]earch [D]iagnostics for [C]urrent Buffer" },
+			{ "<leader>sdb", search_diagnostics_current, desc = "[S]earch [D]iagnostics for current [B]uffer" },
 			{ "<leader>sc", search_colorscheme, desc = "[S]earch [C]olorscheme" },
 			{ "<leader><leader>", search_buffers, desc = "Search Buffers" },
 		},

@@ -1,11 +1,5 @@
 return {
 	{
-		"nvim-treesitter/nvim-treesitter",
-		lazy = false,
-		branch = "main",
-		build = ":TSUpdate",
-	},
-	{
 		"echasnovski/mini.ai",
 		version = false,
 		opts = {},
@@ -30,7 +24,9 @@ return {
 					plugins = {
 						{
 							name = "@vue/typescript-plugin",
-							location = vim.fn.expand("$MASON/packages/vue-language-server/node_modules/@vue/language-server"),
+							location = vim.fn.expand(
+								"$MASON/packages/vue-language-server/node_modules/@vue/language-server"
+							),
 							languages = { "vue" },
 						},
 					},
