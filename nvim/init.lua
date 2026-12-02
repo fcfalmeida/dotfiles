@@ -18,6 +18,7 @@ vim.opt.rtp:prepend(lazypath)
 require("config.options")
 require("config.autocommands")
 require("config.keymaps")
+require("config.lsp")
 
 -- Setup lazy.nvim
 require("lazy").setup({

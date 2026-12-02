@@ -1,0 +1,11 @@
+vim.lsp.enable({
+	"lua_ls",
+	"clangd",
+	"ruff",
+	"ty",
+	"gopls",
+	"docker_language_server",
+	"bashls",
+	"ts_ls",
+	"vue_ls",
+})
