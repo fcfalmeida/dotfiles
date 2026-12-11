@@ -97,6 +97,7 @@ return {
 				yaml = { "prettierd" },
 				sh = { "shfmt" },
 				rust = { "rustfmt" },
+				nix = { "nixfmt" },
 			},
 		},
 		keys = {
